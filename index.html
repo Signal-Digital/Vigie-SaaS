@@ -127,6 +127,43 @@
                 </tbody>
             </table>
         </section>
+
+        <section id="inscription" aria-labelledby="inscription-titre">
+            <h2 id="inscription-titre">Soyez parmi les premiers</h2>
+            <p>Inscrivez-vous en deux minutes : vous serez prévenu dès le lancement et vous garderez le prix de
+                lancement à vie.</p>
+
+            <form action="" method="post">
+                <p>
+                    <label for="email">Votre adresse e-mail</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                </p>
+
+                <fieldset>
+                    <legend>Vous êtes :</legend>
+
+                    <input type="radio" id="profil-freelance" name="profil" value="freelance" required>
+                    <label for="profil-freelance">Freelance</label>
+                    <input type="radio" id="profil-agence" name="profil" value="agence" required>
+                    <label for="profil-agence">Agence</label>
+                    <input type="radio" id="profil-ecommercant" name="profil" value="ecommercant" required>
+                    <label for="profil-ecommercant">E-commerçant</label>
+                    <input type="radio" id="profil-autre" name="profil" value="autre" required>
+                    <label for="profil-autre">Autre</label>
+                </fieldset>
+
+                <p>
+                    <label for="nb-sites">Combien de sites gérez-vous ?</label>
+                    <select id="nb-sites" name="nb_sites" required>
+                        <option value="">Choisissez...</option>
+                        <option value="1-5">1 à 5</option>
+                        <option value="6-20">6 à 20</option>
+                        <option value="21-50">21 à 50</option>
+                        <option value="50-plus">Plus de 50</option>
+                    </select>
+                </p>
+            </form>
+        </section>
     </main>
 
 </body>
