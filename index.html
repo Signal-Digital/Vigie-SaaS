@@ -162,6 +162,52 @@
                         <option value="50-plus">Plus de 50</option>
                     </select>
                 </p>
+
+                <fieldset>
+                    <legend>Quelle formule vous intéresse ? (facultatif)</legend>
+
+                    <input type="radio" id="formule-solo" name="formule" value="solo">
+                    <label for="formule-solo">Solo</label>
+                    <input type="radio" id="formule-pro" name="formule" value="pro">
+                    <label for="formule-pro">Pro</label>
+                    <input type="radio" id="formule-agence" name="formule" value="agence">
+                    <label for="formule-agence">Agence</label>
+                    <input type="radio" id="formule-ne-sait-pas" name="formule" value="ne-sait-pas">
+                    <label for="formule-ne-sait-pas">Je ne sais pas encore</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Quels contrôles vous intéressent le plus ? (facultatif)</legend>
+
+                    <input type="checkbox" id="controle-noindex" name="controles" value="noindex">
+                    <label for="controle-noindex">Balise noindex</label>
+                    <input type="checkbox" id="controle-robots" name="controles" value="robots">
+                    <label for="controle-robots">Fichier robots.txt</label>
+                    <input type="checkbox" id="controle-canonical" name="controles" value="canonical">
+                    <label for="controle-canonical">Balise Canonical</label>
+                    <input type="checkbox" id="controle-balises" name="controles" value="balises">
+                    <label for="controle-balises">Title, meta description et H1</label>
+                    <input type="checkbox" id="controle-erreurs" name="controles" value="erreurs">
+                    <label for="controle-erreurs">Erreurs et redirections</label>
+                    <input type="checkbox" id="controle-ssl" name="controles" value="ssl">
+                    <label for="controle-ssl">Certificat SSL</label>
+                    <input type="checkbox" id="controle-domaine" name="controles" value="domaine">
+                    <label for="controle-domaine">Nom de domaine</label>
+                </fieldset>
+
+                <p>
+                    <label for="anecdote">Un problème SEO qui vous est déjà arrivé ? (facultatif)</label>
+                    <textarea id="anecdote" name="anecdote" rows="4"></textarea>
+                </p>
+
+                <p>
+                    <input type="checkbox" id="consentement" name="consentement" value="oui" required>
+                    <label for="consentement">J'accepte d'être contacté au lancement de Vigie. <a href="confidentialite.html">Politique de confidentialité</a></label>
+                </p>
+
+                <p>
+                    <button type="submit">Rejoindre la liste d'attente</button>
+                </p>
             </form>
         </section>
     </main>
